@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "Sélection Rayon",
+  "apps": [
+    {
+      "id": "dev.rayon.cadran",
+      "name": "Cadran",
+      "description": "Une horloge de salon avec mode nuit et affichage 12 ou 24 heures.",
+      "version": "1.0.4",
+      "file": "Cadran-1.0.4.fbxqml",
+      "artwork": {
+        "accent": "#b6a4ff",
+        "icon": "cadran-icon.png",
+        "background": "cadran-cover.png",
+        "frost": "cadran-blur.png"
+      },
+      "bytes": 10735,
+      "sha256": "9a5ec1452e1439fb39b0d61ecd10edbefa5ab066f4341385616f4960f93cf8dd"
+    },
+    {
+      "id": "sh.mateo.voir",
+      "name": "Voir",
+      "description": "Vos films et vos séries, à partir de vos extensions.",
+      "version": "0.1.0",
+      "file": "Voir-0.1.0.fbxqml",
+      "artwork": {
+        "accent": "#f79719",
+        "icon": "voir-icon.png",
+        "background": "voir-cover.png",
+        "frost": "voir-blur.png"
+      },
+      "bytes": 453728,
+      "sha256": "4a9a4af2680bfcdf401cdadaf471b6183113bb603f29569298358a501333615b"
+    }
+  ]
+}
