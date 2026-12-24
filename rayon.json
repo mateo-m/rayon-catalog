@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "name": "Sélection Rayon",
+  "apps": [
+    {
+      "id": "dev.rayon.cadran",
+      "name": "Cadran",
+      "description": "Passez de 24 h à 12 h avec les flèches. Appuyez sur OK pour le mode nuit.",
+      "version": "1.0.3",
+      "file": "Cadran-1.0.3.fbxqml",
+      "bytes": 10736,
+      "sha256": "27f8795f397f2867373176f0442465a0529269db482a14f0bba9c2a4cf84e7fc"
+    }
+  ]
+}
