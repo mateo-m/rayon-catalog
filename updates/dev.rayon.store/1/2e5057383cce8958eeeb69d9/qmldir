@@ -1,0 +1,14 @@
+Server 1.0 Server.qml
+AppIcon 1.0 AppIcon.qml
+Label 1.0 Label.qml
+Keyboard 1.0 Keyboard.qml
+Browse 1.0 Browse.qml
+Review 1.0 Review.qml
+Hint 1.0 Hint.qml
+Panel 1.0 Panel.qml
+Frost 1.0 Frost.qml
+Backdrop 1.0 Backdrop.qml
+CatalogCache 1.0 CatalogCache.qml
+FocusMotion 1.0 FocusMotion.qml
+UpdateCheck 1.0 UpdateCheck.qml
+Previews 1.0 Previews.qml
