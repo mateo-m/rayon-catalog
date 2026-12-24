@@ -11,7 +11,8 @@
       "artwork": {
         "accent": "#b6a4ff",
         "icon": "cadran-icon.png",
-        "background": "cadran-cover.png"
+        "background": "cadran-cover.png",
+        "frost": "cadran-blur.png"
       },
       "bytes": 10735,
       "sha256": "9a5ec1452e1439fb39b0d61ecd10edbefa5ab066f4341385616f4960f93cf8dd"
