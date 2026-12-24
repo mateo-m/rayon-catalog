@@ -5,11 +5,16 @@
     {
       "id": "dev.rayon.cadran",
       "name": "Cadran",
-      "description": "Passez de 24 h à 12 h avec les flèches. Appuyez sur OK pour le mode nuit.",
-      "version": "1.0.3",
-      "file": "Cadran-1.0.3.fbxqml",
-      "bytes": 10736,
-      "sha256": "27f8795f397f2867373176f0442465a0529269db482a14f0bba9c2a4cf84e7fc"
+      "description": "Une horloge de salon avec mode nuit et affichage 12 ou 24 heures.",
+      "version": "1.0.4",
+      "file": "Cadran-1.0.4.fbxqml",
+      "artwork": {
+        "accent": "#b6a4ff",
+        "icon": "cadran-icon.png",
+        "background": "cadran-cover.png"
+      },
+      "bytes": 10735,
+      "sha256": "9a5ec1452e1439fb39b0d61ecd10edbefa5ab066f4341385616f4960f93cf8dd"
     }
   ]
 }
