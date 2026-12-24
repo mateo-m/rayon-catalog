@@ -12,7 +12,11 @@
         "accent": "#b6a4ff",
         "icon": "cadran-icon.png",
         "background": "cadran-cover.png",
-        "frost": "cadran-blur.png"
+        "frost": "cadran-blur.png",
+        "screenshots": [
+          "cadran-day.png",
+          "cadran-night.png"
+        ]
       },
       "bytes": 10735,
       "sha256": "9a5ec1452e1439fb39b0d61ecd10edbefa5ab066f4341385616f4960f93cf8dd"
@@ -25,9 +29,14 @@
       "file": "Voir-0.1.0.fbxqml",
       "artwork": {
         "accent": "#f79719",
-        "icon": "voir-icon.png",
-        "background": "voir-cover.png",
-        "frost": "voir-blur.png"
+        "icon": "voir-rounded.png",
+        "background": "voir-cinema.jpg",
+        "frost": "voir-cinema-blur.png",
+        "screenshots": [
+          "voir-home.png",
+          "voir-search.png",
+          "voir-settings.png"
+        ]
       },
       "bytes": 453728,
       "sha256": "4a9a4af2680bfcdf401cdadaf471b6183113bb603f29569298358a501333615b"
