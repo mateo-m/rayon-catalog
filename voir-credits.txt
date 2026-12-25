@@ -1,0 +1,20 @@
+Voir film library and Home screen
+
+The posters and still appear in a sample library. The layout fits and crops each image to its card. The backdrop also uses a small blurred copy. No affiliation or endorsement is implied.
+
+Spring © Blender Foundation | cloud.blender.org/spring
+https://commons.wikimedia.org/wiki/File:Spring2019PillarPosterBlender.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+Elephants Dream © Blender Foundation | orange.blender.org
+https://commons.wikimedia.org/wiki/File:ElephantsDreamPoster.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+Sintel © Blender Foundation | www.sintel.org
+https://commons.wikimedia.org/wiki/File:Sintel_poster.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+Big Buck Bunny © Blender Foundation | www.bigbuckbunny.org
+https://commons.wikimedia.org/wiki/File:Big_buck_bunny_poster_big.jpg
+https://commons.wikimedia.org/wiki/File:Big.Buck.Bunny.-.Bunny.Portrait.png
+https://creativecommons.org/licenses/by/3.0/
